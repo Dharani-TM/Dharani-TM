@@ -1,6 +1,6 @@
-##        Hi, I'm Dharani ✨
-AI & Full Stack Developer
-I’m focused on Java, Data Structures & Algorithms, Machine Learning, Computer Vision and Web Development, with a strong emphasis on solving complex problems using efficient algorithms and thoughtful approaches. Passionate about turning ideas into scalable, practical, and modern applications.
+DHARANI T
+Full-stack developer · AI 
+I build web applications, explore AI, and learn by creating real-world projects.
 <!--
 **Dharani-TM/Dharani-TM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
