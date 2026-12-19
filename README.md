@@ -1,9 +1,12 @@
+
 <h1 align="center">DHARANI T</h1>
-<hr>
+
 <h3 align="center">Full-stack developer · AI · Tech explorer</h3>
+
 <p align="center">
   I build web applications, explore AI, and learn by creating real-world projects.
 </p>
+
 <hr>
 
 <h2 align="left">GitHub</h2>
@@ -18,3 +21,4 @@
   <a href="mailto:dharani.thirumalai.m@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/dharani-thirumalai-841154306/">LinkedIn</a>
 </p>
+
