@@ -1,10 +1,10 @@
 
 <h1 align="center">DHARANI T</h1>
 
-<h3 align="center">Full-stack developer · AI · Tech explorer</h3>
+<h3 align="center">Full-stack developer · AI </h3>
 
 <p align="center">
-  I build web applications, explore AI, and learn by creating real-world projects.
+  I build web applications, explore AI and learn by creating real-world projects.
 </p>
 
 <hr>
