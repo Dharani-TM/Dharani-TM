@@ -4,7 +4,7 @@
 <h3 align="center">Full-stack developer · AI </h3>
 
 <p align="center">
-  I build web applications, explore AI and learn by creating real-world projects.
+  I build web applications, explore AI and learn by creating real-world projects
 </p>
 
 <hr>
